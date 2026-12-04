@@ -34,7 +34,7 @@ RUN apt-get update \
 COPY --from=python /venv /venv
 WORKDIR /app
 COPY backend/app ./backend/app
-COPY backend/prolog/domino.pl ./backend/prolog/domino.pl
+COPY backend/prolog/domino.pl backend/prolog/powers.pl ./backend/prolog/
 COPY frontend/index.html frontend/preview.html frontend/style.css ./frontend/
 COPY frontend/assets ./frontend/assets
 COPY --from=elm /src/build ./frontend/build
